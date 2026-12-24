@@ -1,0 +1,15 @@
+{"board":"B","direction":"sideways"}
+{"board":"again"}
+not json
+[1]
+{"node":"a","edge":"b"}
+{"thing":1}
+{"node":"a","lable":"A","color":"mauve","x":1}
+{"node":"a","type":"ghost","shape":"blob","in":"nowhere","draw":[{"line":[[0,0]]}],"chart":[]}
+{"node":"","label":7}
+{"edge":"e","to":"zz","line":"wavy","fromSide":"up","fromPos":2,"via":1}
+{"def":"d","kind":"other","shape":"blob"}
+{"discussion":"t","on":"zz"}
+{"discussion":"u"}
+{"comment":"c","on":"zz","text":""}
+{"comment":"c2"}

@@ -1,0 +1,50 @@
+{
+  "id": "github.com/frontierengineer/application-whiteboard",
+  "title": "Whiteboard",
+  "color": "#4f46e5",
+  "description": "Diagrams a person and an Agent draw together: a whiteboard is a text file of boxes and lines, laid out by itself, and what either changes shows for the other as it happens.",
+  "surface": {
+    "panels": [
+      {
+        "id": "board",
+        "title": "Whiteboard",
+        "description": "Shows a .whiteboard file and edits it",
+        "icon": [
+          {
+            "d": "M3 5h7v5H3z",
+            "kind": "outline"
+          },
+          {
+            "d": "M14 14h7v5h-7z",
+            "kind": "outline"
+          },
+          {
+            "d": "M10 7.5h4a2 2 0 0 1 2 2V14",
+            "kind": "outline"
+          }
+        ],
+        "minWidth": 480,
+        "minHeight": 320
+      }
+    ],
+    "fileEditors": [
+      {
+        "id": "board",
+        "title": "Whiteboard",
+        "panelId": "board",
+        "filenamePatterns": [
+          "*.whiteboard"
+        ]
+      }
+    ]
+  },
+  "agents": {
+    "skills": [
+      {
+        "id": "whiteboard",
+        "title": "Whiteboards",
+        "directory": "skills/whiteboard"
+      }
+    ]
+  }
+}
